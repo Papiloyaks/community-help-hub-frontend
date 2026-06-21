@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom'
 import Navbar from '../../components/layout/Navbar'
 import Footer from '../../components/layout/Footer'
 import { CATEGORIES } from '../../constants/categories'
+import { motion } from 'framer-motion'
 
 export default function Home() {
   return (
@@ -36,20 +37,47 @@ export default function Home() {
           <h2 className="font-display text-2xl font-semibold text-gray-900 mb-8 text-center">
             Browse by category
           </h2>
-          <div className="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-6 gap-3">
-            {CATEGORIES.map(cat => (
-              <Link
-                key={cat.id}
-                to={`/providers?category=${cat.id}`}
-                className="flex flex-col items-center gap-2 p-4 rounded-2xl border border-gray-100 bg-white hover:border-primary-200 hover:bg-primary-50 transition-colors group"
-              >
-                <span className="text-2xl">{cat.icon}</span>
-                <span className="text-xs font-medium text-gray-600 group-hover:text-primary-700 text-center">
-                  {cat.label}
-                </span>
-              </Link>
-            ))}
-          </div>
+          <motion.div
+            className="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-6 gap-3"
+            initial="hidden"
+            animate="visible"
+            variants={{
+              hidden: {},
+              visible: {
+                transition: { staggerChildren: 0.05 },
+              },
+            }}
+          >
+            {CATEGORIES.map(cat => {
+              const Icon = cat.icon
+              return (
+                <motion.div
+                  key={cat.id}
+                  variants={{
+                    hidden: { opacity: 0, y: 12 },
+                    visible: { opacity: 1, y: 0 },
+                  }}
+                >
+                  <Link
+                    to={`/providers?category=${cat.id}`}
+                    className="flex flex-col items-center gap-2 p-4 rounded-2xl border border-gray-100 bg-white hover:border-primary-200 hover:bg-primary-50 transition-colors group"
+                  >
+                    <motion.span
+                      whileHover={{ scale: 1.15, rotate: -6 }}
+                      whileTap={{ scale: 0.95 }}
+                      transition={{ type: 'spring', stiffness: 300, damping: 15 }}
+                      className="text-primary-600"
+                    >
+                      <Icon size={26} />
+                    </motion.span>
+                    <span className="text-xs font-medium text-gray-600 group-hover:text-primary-700 text-center">
+                      {cat.label}
+                    </span>
+                  </Link>
+                </motion.div>
+              )
+            })}
+          </motion.div>
         </div>
       </section>
 
