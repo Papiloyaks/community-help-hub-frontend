@@ -55,8 +55,8 @@ export default function Login() {
       {/* Left panel */}
       <div className="hidden lg:flex w-1/2 bg-primary-600 flex-col justify-between p-12">
         <Link to="/" className="flex items-center gap-2">
-          <span className="w-8 h-8 rounded-lg bg-white/20 flex items-center justify-center text-white font-bold text-sm">C</span>
-          <span className="text-white font-semibold">Community Hub</span>
+          <span className="w-8 h-8 rounded-lg bg-white/20 flex items-center justify-center text-white font-bold text-sm">N</span>
+          <span className="text-white font-semibold">NaboHub</span>
         </Link>
         <div>
           <p className="font-display text-4xl font-bold text-white leading-snug mb-4">

@@ -7,8 +7,8 @@ export default function Footer() {
         <div className="grid grid-cols-2 md:grid-cols-4 gap-8 mb-10">
           <div className="col-span-2 md:col-span-1">
             <div className="flex items-center gap-2 mb-3">
-              <span className="w-7 h-7 rounded-lg bg-primary-600 flex items-center justify-center text-white font-bold text-sm">C</span>
-              <span className="text-white font-semibold">Community Hub</span>
+              <span className="w-7 h-7 rounded-lg bg-primary-600 flex items-center justify-center text-white font-bold text-sm">N</span>
+              <span className="text-white font-semibold">NaboHub</span>
             </div>
             <p className="text-sm leading-relaxed">
               Connecting communities with trusted local service providers.
@@ -39,7 +39,7 @@ export default function Footer() {
           </div>
         </div>
         <div className="border-t border-gray-800 pt-6 text-xs text-center">
-          © {new Date().getFullYear()} Community Help Hub. All rights reserved.
+          © {new Date().getFullYear()} NaboHub. All rights reserved.
         </div>
       </div>
     </footer>

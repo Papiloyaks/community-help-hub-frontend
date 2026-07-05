@@ -25,8 +25,8 @@ export default function Navbar() {
       <div className="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
         {/* Logo */}
         <Link to="/" className="flex items-center gap-2">
-          <span className="w-8 h-8 rounded-lg bg-primary-600 flex items-center justify-center text-white font-bold text-sm">C</span>
-          <span className="font-display font-semibold text-gray-900 text-lg hidden sm:block">Community Hub</span>
+          <span className="w-8 h-8 rounded-lg bg-primary-600 flex items-center justify-center text-white font-bold text-sm">N</span>
+          <span className="font-display font-semibold text-gray-900 text-lg hidden sm:block">NaboHub</span>
         </Link>
 
         {/* Desktop nav */}
@@ -69,8 +69,8 @@ export default function Navbar() {
             </>
           ) : (
             <>
-              <Link to="/login" className="btn-secondary text-sm">Login</Link>
-              <Link to="/register" className="btn-primary text-sm">Get Started</Link>
+              <Link to="/login" className="btn-secondary text-sm hover:bg-green-700 hover:text-white">Login</Link>
+              <Link to="/register" className="btn-primary text-sm hover:bg-white hover:text-black border font-s">Get Started</Link>
             </>
           )}
         </div>

@@ -27,8 +27,8 @@ export default function ForgotPassword() {
   return (
     <div className="min-h-screen flex flex-col items-center justify-center px-6 py-12 bg-gray-50">
       <Link to="/" className="flex items-center gap-2 mb-8">
-        <span className="w-8 h-8 rounded-lg bg-primary-600 flex items-center justify-center text-white font-bold text-sm">C</span>
-        <span className="font-semibold text-gray-900">Community Hub</span>
+        <span className="w-8 h-8 rounded-lg bg-primary-600 flex items-center justify-center text-white font-bold text-sm">N</span>
+        <span className="font-semibold text-gray-900">NaboHub</span>
       </Link>
 
       <div className="w-full max-w-sm card p-8 text-center">
